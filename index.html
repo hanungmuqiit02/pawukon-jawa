@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Pawukon Jawa — Pembacaan Wuku Kelahiran</title>
+  <meta name="description" content="Cek wuku kelahiran Anda berdasarkan perhitungan Pawukon Jawa lengkap dengan ilustrasi tradisional, makna simbol, sengkala, dan catatan praktis.">
+  <meta name="theme-color" content="#163B3A">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Pawukon Jawa">
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-ornament" aria-hidden="true">
+        <span class="ornament-line"></span>
+        <svg class="ornament-emblem" viewBox="0 0 24 24" width="18" height="18" fill="none">
+          <path d="M12 2L15.5 8.5L22 12L15.5 15.5L12 22L8.5 15.5L2 12L8.5 8.5L12 2Z" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+        </svg>
+        <span class="ornament-line"></span>
+      </div>
+      <h1 class="site-title">Pawukon Jawa</h1>
+      <p class="site-subtitle">Pembacaan Wuku, Makna Simbol, &amp; Watak Kelahiran</p>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Navigasi Tab -->
+    <nav class="mode-tabs" role="tablist" aria-label="Navigasi Pawukon">
+      <button
+        type="button"
+        role="tab"
+        id="tab-calc"
+        class="tab-btn is-active"
+        aria-selected="true"
+        aria-controls="panel-calc"
+        data-tab="calc"
+      >
+        <svg class="tab-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="18" rx="2.5"></rect>
+          <line x1="16" y1="2" x2="16" y2="6"></line>
+          <line x1="8" y1="2" x2="8" y2="6"></line>
+          <line x1="3" y1="10" x2="21" y2="10"></line>
+        </svg>
+        <span>Cek Wuku</span>
+      </button>
+      <button
+        type="button"
+        role="tab"
+        id="tab-explore"
+        class="tab-btn"
+        aria-selected="false"
+        aria-controls="panel-explore"
+        data-tab="explore"
+      >
+        <svg class="tab-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+          <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+          <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+        </svg>
+        <span>Lihat Semua 30 Wuku</span>
+      </button>
+    </nav>
+
+    <!-- Status error pemuatan data -->
+    <div id="app-error" class="alert-banner" role="alert" hidden></div>
+
+    <!-- PANEL 1: Kalkulator Tanggal Lahir -->
+    <section
+      id="panel-calc"
+      class="tab-panel is-active"
+      role="tabpanel"
+      aria-labelledby="tab-calc"
+    >
+      <div class="calc-card">
+        <form id="wuku-form" class="wuku-form" novalidate>
+          <div class="form-group">
+            <label for="birthdate" class="form-label">Tanggal Lahir</label>
+            <div class="date-input-wrap">
+              <input
+                type="date"
+                id="birthdate"
+                name="birthdate"
+                class="date-input"
+                required
+                aria-describedby="birthdate-error"
+              >
+            </div>
+            <p id="birthdate-error" class="field-error" role="alert" hidden></p>
+          </div>
+
+          <label class="checkbox-field" for="after-maghrib">
+            <input type="checkbox" id="after-maghrib" name="afterMaghrib" class="checkbox-input">
+            <span class="checkbox-box" aria-hidden="true">
+              <svg viewBox="0 0 14 14" width="12" height="12" fill="none">
+                <path d="M2.5 7.2L5.5 10.2L11.5 3.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="checkbox-copy">
+              <span class="checkbox-title">Lahir setelah Magrib (pergantian hari Jawa)</span>
+              <span class="checkbox-desc">Dalam penanggalan Jawa, pergantian hari dimulai saat matahari terbenam (+1 hari).</span>
+            </span>
+          </label>
+
+          <button type="submit" id="submit-btn" class="primary-btn">
+            <span>Cek Wuku Saya</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <!-- Area Hasil Pembacaan -->
+      <div id="result-section" class="result-section" hidden>
+        <div class="result-meta" id="result-meta">
+          <!-- Diisi oleh JS -->
+        </div>
+
+        <div id="calc-card-mount" class="card-stage">
+          <!-- 3D Flip Card di-render di sini -->
+        </div>
+
+        <div class="result-actions">
+          <button type="button" id="explore-shortcut-btn" class="ghost-btn">
+            Lihat Semua 30 Wuku
+          </button>
+        </div>
+      </div>
+
+      <!-- Prompt pengantar sebelum input -->
+      <div id="empty-intro" class="empty-intro">
+        <p>Masukkan tanggal lahir Anda di atas untuk mengetahui wuku kelahiran dalam siklus 210 hari Pawukon Jawa.</p>
+      </div>
+    </section>
+
+    <!-- PANEL 2: Jelajah Semua 30 Wuku -->
+    <section
+      id="panel-explore"
+      class="tab-panel"
+      role="tabpanel"
+      aria-labelledby="tab-explore"
+      hidden
+    >
+      <div class="explore-toolbar">
+        <div class="explore-heading">
+          <h2 class="section-title">30 Wuku Pawukon Jawa</h2>
+          <p class="section-desc">Ketuk kartu wuku untuk membuka ilustrasi penuh dan membaca makna simbolnya.</p>
+        </div>
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="wuku-search"
+            class="search-input"
+            placeholder="Cari nama wuku atau dewa..."
+            aria-label="Cari wuku"
+            autocomplete="off"
+          >
+        </div>
+      </div>
+
+      <div id="wuku-grid" class="wuku-grid" aria-live="polite">
+        <!-- 30 kartu mini di-render oleh JS -->
+      </div>
+      <p id="search-empty" class="search-empty" hidden>Tidak ada wuku yang cocok dengan pencarian Anda.</p>
+    </section>
+  </main>
+
+  <!-- Modal Pembaca Kartu untuk Mode Jelajah 30 Wuku -->
+  <div
+    id="wuku-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-wuku-title"
+    hidden
+  >
+    <div class="modal-shell">
+      <div class="modal-topbar">
+        <div class="modal-heading-group">
+          <span id="modal-wuku-index" class="modal-kicker">Wuku 01 / 30</span>
+          <h2 id="modal-wuku-title" class="modal-title">Sinta</h2>
+        </div>
+        <button type="button" id="modal-close-btn" class="icon-close-btn" aria-label="Tutup tampilan kartu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div id="modal-card-mount" class="card-stage card-stage--modal">
+        <!-- 3D Flip Card di-render di sini -->
+      </div>
+
+      <div class="modal-nav">
+        <button type="button" id="modal-prev-btn" class="nav-pill-btn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+          <span id="modal-prev-label">Sebelumnya</span>
+        </button>
+        <button type="button" id="modal-next-btn" class="nav-pill-btn">
+          <span id="modal-next-label">Berikutnya</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Siklus 30 Wuku (210 hari) &middot; Penanggalan Pawukon Jawa</p>
+      <p class="footer-note">Disajikan untuk pelestarian budaya dan refleksi tradisi Nusantara.</p>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

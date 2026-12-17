@@ -1,0 +1,1010 @@
+[
+  {
+    "id": 1,
+    "nama": "Sinta",
+    "gambar": "/images/01-sinta.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Yamadipati",
+        "makna": "Dewa Kematian atau pencabut nyawa ini melambangkan pribadi yang sangat disiplin, tepat waktu, pekerja keras, serta pandai menjaga rahasia. Pembawaannya cenderung tegas hingga terasa mengintimidasi. Di sisi lain, pengaruh sifat raksasa membuatnya memiliki dorongan keinginan yang meluap-luap serta sikap yang terkadang keras. Meski dianugerahi banyak kelebihan, perjalanan hidupnya sering diuji oleh kemalangan yang datang tidak terduga."
+      },
+      "pohon": {
+        "nama": "Pohon Gendhayakan",
+        "makna": "Pohon yang rimbun, sejuk, dan menjadi tempat sulur-sulur merambat ini melambangkan sosok pengayom. Ia adalah pribadi yang nyaman diajak berbincang, mampu menjadi teman bagi orang yang kesepian, pendengar yang baik untuk berkeluh kesah, serta kerap menghadirkan solusi bagi sesama yang sedang menghadapi persoalan."
+      },
+      "burung": {
+        "nama": "Burung Gagak",
+        "makna": "Melambangkan usia panjang, pembawaan yang tampak awet muda, gerak yang lincah dan cekatan, serta suara yang lantang dan diperhitungkan. Seperti burung gagak yang peka terhadap pertanda, ia memiliki naluri tajam yang sangat membantu dalam mengambil keputusan sekaligus memberi pengaruh kuat bagi lingkungan sekitarnya."
+      },
+      "bangunan": {
+        "nama": "Rumah di Depan",
+        "makna": "Menggambarkan etos kerja yang tinggi, aliran rezeki yang melimpah, keberuntungan yang baik, serta kemampuan mengatur keuangan secara rapi. Ia senang berbagi kepada sesama, walau terkadang masih terselip harapan akan balasan. Sikap rendah hati perlu selalu dijaga agar tidak terjerumus pada sifat sombong dan serakah."
+      },
+      "umbul_umbul": {
+        "nama": "Membawa Umbul-umbul",
+        "makna": "Menandakan kedudukan yang dihormati dan dimuliakan oleh lingkungan sekitar, disertai rasa percaya diri yang kuat. Ia cenderung gemar memperlihatkan hasil kerja atau pencapaiannya, sehingga tetap perlu mengedepankan kehati-hatian dalam setiap tindakan."
+      },
+      "jembangan": {
+        "nama": "Air Merendam Kaki",
+        "makna": "Melambangkan dinamika hubungan yang kerap mengalami pasang surut atau terasa panas dingin saat berurusan dengan orang lain. Meskipun demikian, kejernihan pikirannya tetap terjaga sehingga ia mampu mengambil keputusan dengan kepala dingin."
+      },
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Memasuki Usia Paruh Baya",
+      "makna": "Potensi kemalangan atau kerentanan hidup cenderung muncul seiring bertambahnya usia, terutama ketika memasuki fase paruh baya."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 2,
+    "nama": "Landep",
+    "gambar": "/images/02-landep.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Mahadewa",
+        "makna": "Dewa Kemuliaan dan Kepahlawanan ini mencerminkan pribadi yang penuh percaya diri, berwibawa, dan selalu siap menjadi pusat perhatian. Ia berjiwa dermawan, tulus membantu tanpa mengharapkan imbalan, serta mampu membangkitkan semangat orang-orang di sekitarnya. Dalam tradisi pawukon, ia digambarkan berjodoh dengan pasangan yang rupawan dan dikaruniai banyak keturunan, walau keutamaan wataknya tidak serta-merta menurun kepada anak cucunya."
+      },
+      "pohon": {
+        "nama": "Pohon Gendhayakan",
+        "makna": "Pohon yang rimbun, sejuk, dan menjadi tempat sulur-sulur merambat ini melambangkan sosok tempat berlindung bagi banyak orang. Ia nyaman diajak berbicara, mampu menemani orang yang merasa sendiri, terbuka menjadi tempat mencurahkan isi hati, serta sigap menawarkan jalan keluar bagi masalah orang lain."
+      },
+      "burung": {
+        "nama": "Burung Tatra / Atat Kembang",
+        "makna": "Burung yang indah, bernilai tinggi, dan lazim dipelihara oleh kalangan terpandang. Simbol ini menggambarkan pribadi dengan reputasi baik, setia, memancarkan energi yang menyenangkan, serta mudah mendapatkan simpati dan kepercayaan dari atasan maupun tokoh penting."
+      },
+      "bangunan": {
+        "nama": "Rumah di Depan",
+        "makna": "Melambangkan pribadi pekerja keras dengan rezeki yang mengalir lancar, banyak keberuntungan, serta pengelolaan keuangan yang tertata. Ia gemar berbagi, meski terkadang masih menyisakan pamrih. Kewaspadaan batin diperlukan agar keberlimpahan tidak memicu rasa takabur dan serakah."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Tertimpa Kayu",
+      "makna": "Rentan mengalami kemalangan yang bersumber dari hal-hal yang semula dianggap kokoh dan dapat diandalkan, namun ternyata rapuh."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 3,
+    "nama": "Wukir",
+    "gambar": "/images/03-wukir.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Mahayekti",
+        "makna": "Dewa Kreativitas ini menggambarkan pribadi dengan daya pikir tinggi, visioner, berpikiran maju, dan gemar memandang persoalan dari sudut pandang yang berbeda. Ia tumbuh menjadi sosok yang mandiri, gagah, berpenampilan memikat, memiliki ketertarikan pada sisi spiritual, serta berbakat besar dalam menekuni hobinya. Meski demikian, terkadang muncul ketertarikan atau keinginan terhadap barang milik orang lain."
+      },
+      "pohon": {
+        "nama": "Pohon Nagasari",
+        "makna": "Pohon yang indah, beraroma harum, bernilai tinggi, dan biasa ditanam di lingkungan istana maupun tempat suci. Simbol ini menandakan pribadi bernilai unggul dengan kemampuan berbicara di depan umum yang sangat baik, mudah disukai atasan, serta senantiasa mendapat limpahan kasih dari Tuhan."
+      },
+      "burung": {
+        "nama": "Burung Manyar",
+        "makna": "Dikenal sebagai burung pembangun sarang yang tekun, simbol ini mencerminkan sifat pekerja yang ulet namun sangat kompetitif. Ia tidak suka disaingi dan memiliki harga diri serta ego yang cukup besar."
+      },
+      "bangunan": {
+        "nama": "Rumah di Depan",
+        "makna": "Menggambarkan pribadi pekerja keras yang dikaruniai rezeki berlimpah, keberuntungan baik, serta pengelolaan keuangan yang rapi. Ia senang berbagi kepada orang lain walau kadang masih berharap pengakuan atau balasan. Sikap mawas diri penting agar terhindar dari sifat sombong dan serakah."
+      },
+      "umbul_umbul": null,
+      "jembangan": {
+        "nama": "Air di Depan",
+        "makna": "Melambangkan kerendahan hati, sikap bersahaja, tidak sombong, serta kecenderungan untuk tidak menonjolkan diri secara berlebihan."
+      },
+      "khusus": {
+        "nama": "Gunung",
+        "makna": "Seperti gunung yang tampak indah dari kejauhan namun terasa angker dan menantang ketika didaki, pribadinya menyimpan sisi misterius. Ketika telah menetapkan kehendak, pendiriannya sangat kokoh dan sulit dibantah."
+      }
+    },
+    "sengkala": {
+      "utama": "Dianiaya",
+      "makna": "Rentan menghadapi kemalangan berupa tindakan buruk atau kejahatan yang terjadi secara terang-terangan di depan mata, dalam kondisi sadar, namun sulit dilawan karena sudah kalah daya."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 4,
+    "nama": "Kurantil",
+    "gambar": "/images/04-kurantil.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Surya",
+        "makna": "Dewa Matahari ini melambangkan pribadi yang bersinar, cemerlang, hangat, disiplin, tulus, dan menjunjung tinggi keadilan. Walau memiliki kualitas diri yang terang, jalan pekerjaan atau tanggung jawab yang diembannya cenderung berat dan penuh tantangan."
+      },
+      "pohon": {
+        "nama": "Kayu Tangan",
+        "makna": "Pohon dengan ranting dan daun menyerupai bentuk tangan yang tampak bergerak saat tertiup angin, memiliki getah beracun, serta rantingnya mudah tersangkut benda. Simbol ini menandakan sifat yang aktif dan sulit diam, namun perlu waspada terhadap kebiasaan mencampuri urusan atau membawa pengaruh kurang baik bagi sekitar."
+      },
+      "burung": {
+        "nama": "Burung Serindit",
+        "makna": "Burung berbulu cerah dengan gerak yang lincah dan cepat ini menggambarkan pribadi yang atraktif, energik, dan tangkas dalam beraktivitas."
+      },
+      "bangunan": {
+        "nama": "Rumah Terguling ke Depan",
+        "makna": "Menggambarkan kecenderungan bersikap boros serta pengelolaan keuangan yang kurang teratur, sehingga perlu disiplin ekstra dalam menjaga stabilitas ekonomi."
+      },
+      "umbul_umbul": {
+        "nama": "Umbul-umbul di Belakang",
+        "makna": "Menandakan keberhasilan, kehormatan, dan kemuliaan hidup yang baru benar-benar terasa matang dan memuncak pada usia tua."
+      },
+      "jembangan": {
+        "nama": "Air di Sebelah Kiri",
+        "makna": "Menjadi pengingat akan kecenderungan mengesampingkan prinsip, budi pekerti, dan nilai moral. Tanpa kendali diri yang kuat, ia mudah bertindak tanpa menimbang baik buruknya serta rentan terdorong pada keinginan yang menyimpang."
+      },
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Jatuh saat Memanjat",
+      "makna": "Rentan mengalami kemalangan atau kegagalan justru pada saat sedang berusaha naik menuju kedudukan atau pencapaian yang lebih tinggi."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 5,
+    "nama": "Talu",
+    "gambar": "/images/05-talu.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Bayu",
+        "makna": "Dewa Angin ini melambangkan pribadi yang dinamis, fleksibel, namun tetap teguh memegang prinsip. Pembawaannya bisa sangat lembut, tetapi amarahnya dapat menjadi berbahaya. Jika telah memiliki keinginan, tekadnya sulit dihalangi. Tutur katanya lugu dan polos, sehingga membuatnya dihormati orang sekitar."
+      },
+      "pohon": {
+        "nama": "Pohon Walikukun",
+        "makna": "Kayunya terkenal ulet, awet, tidak mudah patah, dan mudah dibelah, walau cukup sukar diolah. Secara tradisional dipercaya melindungi rumah dari gangguan gaib. Simbol ini menggambarkan keteguhan batin (tatag budine) dan daya tahan mental yang kokoh."
+      },
+      "burung": {
+        "nama": "Burung Branjangan",
+        "makna": "Burung yang mampu berkicau sambil terbang di tempat dan sering dikaitkan dengan datangnya angin besar. Simbol ini mencerminkan pribadi yang sulit duduk diam, selalu ingin segera menuntaskan setiap pekerjaan, serta memiliki sisi usil."
+      },
+      "bangunan": {
+        "nama": "Rumah di Depan",
+        "makna": "Menggambarkan pribadi pekerja keras yang dikaruniai rezeki berlimpah, banyak keberuntungan, pengelolaan keuangan yang baik, serta gemar berbagi. Tetap diperlukan kehati-hatian agar tidak terjebak dalam sifat takabur dan serakah."
+      },
+      "umbul_umbul": {
+        "nama": "Umbul-umbul di Belakang",
+        "makna": "Menandakan derajat kemuliaan dan kehormatan hidup yang akan dicapai pada masa tua."
+      },
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Terkena Taring atau Tanduk",
+      "makna": "Rentan menemui kemalangan akibat serangan balik dari hewan maupun manusia yang tersulut amarahnya karena merasa diganggu."
+    },
+    "catatan_praktis": {
+      "bidang": "Karier dan Usaha",
+      "isi": "Disarankan untuk menghindari bidang usaha peternakan."
+    }
+  },
+  {
+    "id": 6,
+    "nama": "Gumbreg",
+    "gambar": "/images/06-gumbreg.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Cakra",
+        "makna": "Dewa Persuratan dan cendekiawan kahyangan ini menggambarkan pribadi yang teliti, tekun, cekatan, cerdas, memiliki kemampuan literasi yang baik, serta berbakat dalam urusan tata kelola dan birokrasi. Ia unggul dibandingkan lingkungannya, tidak banyak bicara namun selalu langsung menuju inti persoalan, serta berhati ikhlas dan dermawan."
+      },
+      "pohon": {
+        "nama": "Pohon Mandira / Beringin",
+        "makna": "Pohon yang sangat teduh, sejuk, menjadi tempat berlindung, sekaligus penjaga mata air. Simbol ini mencerminkan pribadi yang disukai banyak orang, berperilaku meneduhkan, menjadi tempat mencurahkan isi hati serta meminta pertolongan, dan mampu memberi manfaat luas bagi kehidupan orang lain."
+      },
+      "burung": {
+        "nama": "Ayam Hutan",
+        "makna": "Memiliki bulu indah dan kokok merdu sebagai penanda pagi, walau tidak mampu terbang jauh. Lazim dipelihara oleh kalangan terpandang dalam sangkar bagus di depan rumah sebagai kebanggaan. Simbol ini menandakan pesona diri yang menarik perhatian dan dihargai oleh tokoh-tokoh berpengaruh."
+      },
+      "bangunan": {
+        "nama": "Rumah di Belakang Sebelah Kiri",
+        "makna": "Melambangkan sifat yang sangat dermawan dan tulus tanpa pamrih, hingga terkadang tidak terlalu memikirkan kepemilikan harta bendanya sendiri."
+      },
+      "umbul_umbul": null,
+      "jembangan": {
+        "nama": "Air Merendam Kaki Bagian Depan",
+        "makna": "Menggambarkan gaya kepemimpinan atau tutur kata yang tampak tenang dan santai pada awalnya, namun sesungguhnya tegas dan keras di balik sikap tersebut."
+      },
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Terkena Air",
+      "makna": "Rentan tertimpa persoalan, beban, atau tuntutan untuk menyelesaikan suatu masalah, padahal ia sama sekali tidak terlibat maupun ikut menikmati awal mula perkara tersebut."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 7,
+    "nama": "Warigalit",
+    "gambar": "/images/07-warigalit.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Nglanglang Asmara",
+        "makna": "Dewa Asmara dan Cinta ini mencerminkan pribadi yang berpenampilan menarik, memikat, mudah menjadi pusat perhatian, serta memiliki kebutuhan besar untuk memberi dan menerima kasih sayang. Pesonanya membuatnya berpotensi mudah memikat banyak hati, namun ia juga pencemburu, kerap sungkan mengutarakan kehendak sendiri, menghindari obrolan kosong atau gosip, cenderung menjaga jarak secara emosional, serta sulit mengakhiri hubungan meski hatinya telah terluka."
+      },
+      "pohon": {
+        "nama": "Pohon Sulastri",
+        "makna": "Pohon indah yang melegenda sebagai simbol perjodohan dan kerap ditanam di halaman rumah. Simbol ini menggambarkan kepribadian yang hangat, disukai banyak orang, dan mudah membuat orang lain terpikat."
+      },
+      "burung": {
+        "nama": "Burung Kepodang",
+        "makna": "Burung berbulu elok dan rapi yang dikenal setia pada satu pasangan serta gemar menyendiri. Simbol ini menandakan pribadi penjaga cinta yang tidak gemar berbasa-basi, namun mudah diliputi rasa cemburu dan tidak mudah menaruh kepercayaan kepada orang lain."
+      },
+      "bangunan": {
+        "nama": "Menghadap ke Candi",
+        "makna": "Menggambarkan jiwa spiritual yang kuat, tekun beribadah, gemar menyepi untuk merenung, serta sanggup menjalani laku prihatin."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Tertabrak, Terserempet, dan Sejenisnya",
+      "makna": "Rentan mengalami kemalangan yang dipicu oleh kelalaian atau pergerakan orang lain di sekitarnya."
+    },
+    "catatan_praktis": {
+      "bidang": "Karier dan Usaha",
+      "isi": "Disarankan untuk tidak memilih profesi sebagai pengemudi atau sopir."
+    }
+  },
+  {
+    "id": 8,
+    "nama": "Warigagung",
+    "gambar": "/images/08-warigagung.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Pancaresi / Maharesi",
+        "makna": "Dewa lambang kejayaan, kebaktian, dan kemanusiaan yang bertugas memberi petunjuk, nasihat, anugerah, serta perlindungan bagi manusia—sebagaimana sosok Begawan Padmanaba, guru Kresna dan Arjuna. Simbol ini menandakan pribadi bijaksana yang memikul tanggung jawab dan beban hidup cukup berat."
+      },
+      "pohon": {
+        "nama": "Pohon Cemara",
+        "makna": "Kayunya terasa lembut dan mudah diolah, namun menjadi keras dan awet setelah dibentuk. Simbol ini mencerminkan pribadi yang dihormati, gemar berbicara dengan tutur kata manis dan enak didengar, tetapi sangat keras kepala ketika sudah menginginkan sesuatu."
+      },
+      "burung": {
+        "nama": "Burung Bethet",
+        "makna": "Burung yang aktif, lincah berbicara, mudah dijinakkan, serta piawai mencari makan. Simbol ini menggambarkan sosok pemberani yang cakap bernegosiasi dan terampil dalam mencari sumber penghidupan."
+      },
+      "bangunan": {
+        "nama": "Rumah di Depan dan di Belakang",
+        "makna": "Menandakan aliran rezeki yang melimpah, namun ketulusannya cenderung setengah hati; ia mudah memberi atau mengikhlaskan sesuatu di awal, lalu merasa menyesal di kemudian hari."
+      },
+      "umbul_umbul": {
+        "nama": "Umbul-umbul di Depan",
+        "makna": "Melambangkan pencapaian kesuksesan, pengakuan, dan kemapanan yang diraih sejak usia muda."
+      },
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Hukuman atau Amarah dari Kerabat dan Keluarga",
+      "makna": "Rentan menemui kemalangan atau persoalan yang bersumber dari hubungan dengan orang-orang terdekat, seperti anggota keluarga atau sahabat."
+    },
+    "catatan_praktis": {
+      "bidang": "Karier dan Usaha",
+      "isi": "Disarankan untuk menghindari kerja sama bisnis bersama keluarga atau teman dekat."
+    }
+  },
+  {
+    "id": 9,
+    "nama": "Julungwangi",
+    "gambar": "/images/09-julungwangi.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Sambu / Sambo",
+        "makna": "Dewa Kejujuran, Kehakiman, dan penguasa awan ini menggambarkan pribadi yang mudah dikenal luas oleh masyarakat. Bahkan sebelum keinginan atau rencananya terwujud, kabar mengenai dirinya—terutama hal-hal baik—sudah cepat tersebar ke banyak orang."
+      },
+      "pohon": {
+        "nama": "Pohon Cempaka",
+        "makna": "Pohon berbunga lebat yang indah dan beraroma harum. Simbol ini mencerminkan pribadi yang penuh empati, berlimpah kasih sayang, disenangi banyak kalangan, serta pantas dijadikan teladan."
+      },
+      "burung": {
+        "nama": "Burung Kutilang",
+        "makna": "Melambangkan pribadi yang fasih berbicara di depan umum, aktif berkomunikasi, mudah disukai oleh atasan, serta memiliki kapasitas kepemimpinan yang baik."
+      },
+      "bangunan": null,
+      "umbul_umbul": {
+        "nama": "Umbul-umbul di Belakang",
+        "makna": "Menandakan derajat kemuliaan dan kehormatan hidup yang akan dicapai pada masa tua."
+      },
+      "jembangan": {
+        "nama": "Air di Depan",
+        "makna": "Menggambarkan pribadi yang tampak tulus dalam berbagi, namun di lubuk hatinya masih tersimpan keinginan untuk memperoleh pengakuan dan menjaga reputasi."
+      },
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Diterkam Harimau",
+      "makna": "Rentan mengalami kemalangan akibat ancaman dari pihak berwatak buas atau orang berniat buruk yang mengincar sesuatu yang dimilikinya."
+    },
+    "catatan_praktis": {
+      "bidang": "Karier dan Usaha",
+      "isi": "Disarankan untuk tidak menduduki jabatan politik atau kursi kekuasaan tertentu."
+    }
+  },
+  {
+    "id": 10,
+    "nama": "Sungsang",
+    "gambar": "/images/10-sungsang.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Gana / Ganesha",
+        "makna": "Dewa Kecerdasan dan Ilmu Pengetahuan ini mewariskan watak gajah yang kuat, pemberani, dan tidak gentar menghadapi lawan seberat sekalipun. Meski cerdas dan tangguh, dorongan nafsunya besar serta amarahnya mudah tersulut sehingga rentan memicu permusuhan."
+      },
+      "pohon": {
+        "nama": "Kayu Tangan",
+        "makna": "Pohon bergetah beracun dengan ranting dan daun menyerupai tangan yang mudah tersangkut benda serta tampak bergerak saat tertiup angin. Simbol ini menandakan pembawaan yang aktif, namun perlu menjaga sikap agar tidak merugikan atau melukai orang lain."
+      },
+      "burung": {
+        "nama": "Burung Kenari",
+        "makna": "Memiliki sifat menjaga wilayah secara ketat dan cenderung agresif saat disatukan dengan burung lain. Dalam konteks watak, simbol ini menjadi pengingat terhadap sifat boros, kecenderungan berutang, serta keberuntungan yang kurang stabil."
+      },
+      "bangunan": {
+        "nama": "Rumah Terjungkir / Ambruk",
+        "makna": "Menggambarkan kelemahan dalam mengelola rezeki dan keuangan, sehingga perlu perencanaan yang lebih disiplin agar penghasilan tidak cepat habis."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Terkena Senjata Tajam",
+      "makna": "Rentan menemui kemalangan akibat serangan atau senjata pihak lain saat terlibat dalam konflik maupun pertikaian."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 11,
+    "nama": "Galungan",
+    "gambar": "/images/11-galungan.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Kamajaya",
+        "makna": "Dewa lambang keharmonisan dan cinta kasih ini mencerminkan pribadi yang berpenampilan menarik, lembut tutur katanya, namun tetap berpendirian kuat dan tidak mudah goyah. Ia pandai menghibur orang yang bersedih, senantiasa mengutamakan kebaikan, serta menjauhi perbuatan tercela."
+      },
+      "pohon": {
+        "nama": "Kayu Tangan",
+        "makna": "Pohon bergetah beracun dengan ranting dan daun menyerupai tangan yang tampak bergerak saat terkena angin serta mudah menyangkut benda. Simbol ini mengingatkan perlunya kehati-hatian dalam bertindak agar tidak menimbulkan gesekan dengan sekitar."
+      },
+      "burung": {
+        "nama": "Burung Bidho (Elang Bido)",
+        "makna": "Sejenis burung elang yang melambangkan dorongan keinginan yang besar. Tanpa pengendalian diri, ia rentan menginginkan atau mengakui milik orang lain, terlena oleh ambisi pribadi, serta mengalami hambatan dalam hal keberuntungan."
+      },
+      "bangunan": null,
+      "umbul_umbul": null,
+      "jembangan": {
+        "nama": "Air Dipangku",
+        "makna": "Menggambarkan pribadi yang rela berkorban secara penuh, namun kurang berhati-hati dan cenderung boros dalam mengelola sumber daya maupun rezeki."
+      },
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Perselisihan",
+      "makna": "Rentan menemui kemalangan akibat terlibat dalam pertikaian atau konflik berkepanjangan dengan orang lain."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 12,
+    "nama": "Kuningan",
+    "gambar": "/images/12-kuningan.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Indra",
+        "makna": "Pemimpin para dewa ini melambangkan pribadi berderajat tinggi, memiliki kemampuan dan kelebihan yang menonjol, serta bersuara merdu dan enak didengar. Namun, keunggulan tersebut perlu diimbangi kerendahan hati agar tidak berkembang menjadi sikap angkuh dan egois."
+      },
+      "pohon": {
+        "nama": "Pohon Wijayakusuma",
+        "makna": "Bunga yang mekar pada malam hari, indah, harum, misterius, dan kerap dianggap membawa pertanda khusus. Simbol ini mencerminkan pribadi yang gemar menyepi serta memiliki tutur kata yang penuh wibawa dan terasa bertuah (wingit)."
+      },
+      "burung": {
+        "nama": "Burung Raja Udang",
+        "makna": "Menggambarkan pribadi yang terampil dan tekun dalam bekerja, namun cenderung pemalu, senang menyendiri, berhati sensitif, serta mudah merasa tersinggung atau sakit hati."
+      },
+      "bangunan": {
+        "nama": "Rumah Tertutup di Belakang",
+        "makna": "Menandakan aliran rezeki yang baik disertai sikap sangat protektif terhadap harta, hingga terkadang terkesan kikir atau kurang terbuka untuk berbagi."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Ucapan",
+      "makna": "Rentan menemui kemalangan yang bersumber dari perkataan yang terlanjur dilontarkan tanpa pertimbangan matang."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 13,
+    "nama": "Langkir",
+    "gambar": "/images/13-langkir.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Kala",
+        "makna": "Dewa Waktu yang digambarkan sebagai raksasa yang menggigit tubuhnya sendiri ini melambangkan dorongan nafsu yang sangat besar serta kecenderungan mengutamakan kepentingan diri dan keluarga sendiri. Sisi kerasnya membuat orang sekitar segan atau takut karena ia mudah marah dan memicu keributan. Namun, apabila ia mau memperbaiki diri dan memperdalam sisi spiritual, hatinya akan melunak, ia menjadi cepat menguasai ilmu, serta mampu mengajarkannya kepada orang lain."
+      },
+      "pohon": {
+        "nama": "Pohon Cemara Rubuh dan Pohon Ingas",
+        "makna": "Pohon cemara yang tumbang melambangkan kerentanan fisik, mudah jatuh sakit, serta perjalanan hidup yang sarat ujian. Sementara itu, pohon ingas yang rimbun namun bergetah panas dan beracun melambangkan sifat yang tidak nyaman dijadikan tempat berlindung, karena pengaruh buruknya mudah menular kepada lingkungan sekitar."
+      },
+      "burung": {
+        "nama": "Burung Puyuh",
+        "makna": "Burung yang tidak mampu terbang jauh namun pemberani dan tidak gentar menghadapi bahaya. Simbol ini mencerminkan pribadi yang mandiri dan tidak bergantung pada orang lain, walau perlu menjaga diri agar tidak terjerumus pada tindakan kurang terpuji."
+      },
+      "bangunan": null,
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Pencurian dengan Ilmu Gaib",
+      "makna": "Rentan mengalami kemalangan akibat ulah pihak berniat jahat yang berupaya merampas miliknya melalui cara-cara tidak kasat mata."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 14,
+    "nama": "Mandasiya",
+    "gambar": "/images/14-mandasiya.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Brama",
+        "makna": "Dewa Api ini mencerminkan pribadi yang emosional, amarahnya mudah menyala, sulit memaafkan, mudah menyimpan dendam, serta rentan bertindak kasar saat tersulut emosi. Meski memiliki keberuntungan baik dan gaya perintah yang terdengar tenang, hubungannya dengan saudara sendiri kerap kurang harmonis."
+      },
+      "pohon": {
+        "nama": "Pohon Asem",
+        "makna": "Kayunya dikenal kuat, tahan lama, dan memiliki serat yang indah. Simbol ini melambangkan pribadi bernilai tinggi dan berdaya tahan kuat sehingga disenangi oleh banyak orang."
+      },
+      "burung": {
+        "nama": "Burung Pelatuk Bawang",
+        "makna": "Melambangkan pribadi yang berjiwa besar, tangguh, berani, berwibawa tinggi, berwatak keras, serta memiliki tanggung jawab dan kesibukan kerja yang melimpah."
+      },
+      "bangunan": {
+        "nama": "Rumah Terbuka Pintunya di Depan",
+        "makna": "Menandakan aliran rezeki yang baik dan sikap yang terbuka, tidak terlalu protektif atau perhitungan terhadap harta yang dimilikinya."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Api",
+      "makna": "Rentan menemui kemalangan yang dipicu oleh kobaran emosi yang tidak terkendali, baik dari dalam dirinya sendiri maupun dari orang lain."
+    },
+    "catatan_praktis": {
+      "bidang": "Keluarga",
+      "isi": "Perlu memberi perhatian lebih dalam menjaga keharmonisan hubungan dengan saudara kandung atau kerabat dekat."
+    }
+  },
+  {
+    "id": 15,
+    "nama": "Julungwujut",
+    "gambar": "/images/15-julungwujut.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Baruna",
+        "makna": "Dewa Laut ini menggambarkan pribadi yang pendiam dan tidak banyak bicara, namun menyimpan kedalaman emosi yang besar. Apabila amarahnya terpancing, reaksinya bisa terasa sangat menakutkan bagi orang sekitar."
+      },
+      "pohon": {
+        "nama": "Pohon Rembuyut",
+        "makna": "Pohon yang tampak indah walau bunganya tidak beraroma harum, tetapi tetap dicari banyak orang karena manfaatnya yang besar. Simbol ini menandakan pribadi yang berguna bagi sesama dan kerap didekati oleh kalangan terpandang."
+      },
+      "burung": {
+        "nama": "Burung Emprit Jawa",
+        "makna": "Melambangkan pribadi yang perkataannya mudah diikuti dan dipercaya oleh orang lain. Meskipun kondisi materinya cenderung sederhana, ia memiliki banyak keinginan dan cita-cita."
+      },
+      "bangunan": {
+        "nama": "Menghadap Candi",
+        "makna": "Menggambarkan ketekunan dalam beribadah, kesanggupan menjalani laku prihatin, serta kecenderungan kuat pada kehidupan spiritual."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": {
+        "nama": "Gunung di Depan",
+        "makna": "Melambangkan ambisi dan cita-cita yang besar disertai dorongan kuat agar segala keinginannya segera terwujud."
+      }
+    },
+    "sengkala": {
+      "utama": "Disumpahi Orang",
+      "makna": "Rentan menemui kemalangan akibat ucapan buruk atau rasa sakit hati dari orang lain yang merasa tidak nyaman oleh tindakannya."
+    },
+    "catatan_praktis": {
+      "bidang": "Karier dan Usaha",
+      "isi": "Berpotensi berkembang di bidang yang memanfaatkan pengaruh suara dan komunikasi publik, seperti pemengaruh (influencer)."
+    }
+  },
+  {
+    "id": 16,
+    "nama": "Pahang",
+    "gambar": "/images/16-pahang.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Tantra",
+        "makna": "Melambangkan pribadi yang sangat ambisius, kompetitif, tegas, penuh semangat, dan bertekad bulat ketika menginginkan sesuatu. Namun, rasa percaya diri yang berlebihan kerap membuatnya terkesan sombong, gemar memaksa, enggan mengalah, serta suka menonjolkan kemampuannya. Dalam tafsir tradisional, watak yang terlalu keras ini dapat membawa ujian berupa rasa kesepian, sedikit saudara, kesulitan memperoleh keturunan, serta hambatan dalam urusan rezeki."
+      },
+      "pohon": {
+        "nama": "Pohon Gendhayakan",
+        "makna": "Pohon rimbun dan sejuk tempat sulur-sulur merambat ini melambangkan sisi pengayom dalam dirinya. Ia tetap bisa menjadi teman berbincang yang nyaman, pendamping bagi orang kesepian, tempat berkeluh kesah, sekaligus pemberi solusi bagi persoalan orang lain."
+      },
+      "burung": {
+        "nama": "Burung Cucak / Cacot",
+        "makna": "Dikenal agresif menjaga wilayah dan riuh kicauannya. Simbol ini mencerminkan pribadi yang banyak bicara, namun perlu menahan diri dari kecenderungan merundung orang lain maupun mengambil hal yang bukan haknya."
+      },
+      "bangunan": null,
+      "umbul_umbul": null,
+      "jembangan": {
+        "nama": "Membelakangi Air di Sebelah Kiri",
+        "makna": "Menggambarkan batin yang sering diliputi keraguan, padahal jika dijalani dengan tenang keadaannya justru aman. Selain itu, muncul pula kecenderungan bertindak menyimpang dan bersikap berlebihan demi terlihat unggul."
+      },
+      "khusus": {
+        "nama": "Membawa Senjata",
+        "makna": "Melambangkan tingkat kewaspadaan yang tinggi, hingga sikapnya terkadang terkesan mengancam meski sebenarnya tidak sedang berniat menyerang."
+      }
+    },
+    "sengkala": {
+      "utama": "Dianiaya",
+      "makna": "Rentan menghadapi kemalangan akibat tindakan jahat yang berlangsung terang-terangan dan disadari penuh, namun sulit dilawan karena sudah kalah daya."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 17,
+    "nama": "Kuruwelut",
+    "gambar": "/images/17-kuruwelut.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Wisnu",
+        "makna": "Dewa Kebijaksanaan ini menggambarkan sosok cendekiawan yang cerdas, cerdik, penuh perhitungan, dan mengandalkan kekuatan intelektualnya. Ia ramah, mudah bergaul, dan memiliki tutur kata yang penuh daya batin sehingga ucapannya kerap menjadi kenyataan (wingit). Kelemahan yang perlu diperbaiki terletak pada tingkat ketekunan yang terkadang kurang konsisten."
+      },
+      "pohon": {
+        "nama": "Pohon Parijatha",
+        "makna": "Tumbuhan epifit bernilai tinggi yang lazim dimiliki kalangan terpandang. Simbol ini menandakan pribadi yang mandiri dalam mencari penghidupan serta sanggup menjalani laku prihatin."
+      },
+      "burung": {
+        "nama": "Burung Sepahan",
+        "makna": "Berkicau nyaring namun berperilaku hati-hati dan sederhana dalam kebutuhan makan. Simbol ini menggambarkan pribadi yang memiliki ketegasan prinsip, tetapi tetap luwes, lembut tabiatnya, dan sulit terpancing amarah."
+      },
+      "bangunan": null,
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": {
+        "nama": "Membawa Senjata Cakra",
+        "makna": "Senjata berbentuk roda bergerigi tajam yang berputar ini melambangkan watak ksatria yang pemberani, kritis, berhati tegas, berpikiran tajam, dan siap mengambil keputusan berat tanpa ragu."
+      }
+    },
+    "sengkala": {
+      "utama": "Terkena Senjata",
+      "makna": "Rentan menemui kemalangan akibat serangan senjata pihak lain saat terlibat dalam konflik atau pertikaian."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 18,
+    "nama": "Marakeh",
+    "gambar": "/images/18-marakeh.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Surenggana",
+        "makna": "Menggambarkan pribadi yang cenderung rendah diri, tidak menyukai persaingan ketat, dan lebih memilih bersikap sederhana tanpa menonjolkan diri. Ia menerima jalan takdir dengan lapang, berdaya ingat tajam, tidak canggung saat berinteraksi, serta mudah mendapat perhatian sekitar, walau memiliki sisi manja dan terkadang enggan bergerak cepat."
+      },
+      "pohon": {
+        "nama": "Pohon Trengguli",
+        "makna": "Kayunya berguna untuk berbagai keperluan, tetapi buahnya tidak dapat dikonsumsi. Simbol ini menggambarkan usaha atau kerja keras yang hasilnya terkadang belum sepenuhnya terasa manfaatnya secara langsung."
+      },
+      "burung": {
+        "nama": "Tidak Ada",
+        "makna": "Wuku ini tidak memiliki simbol burung. Secara tradisional, kondisi ini dimaknai sebagai isyarat bahwa ia kurang cocok diberi tugas bepergian terlalu jauh seorang diri karena rentan menghadapi bahaya atau rintangan."
+      },
+      "bangunan": {
+        "nama": "Rumahnya Digotong",
+        "makna": "Melambangkan derajat hidup yang tinggi dan rasa syukur yang besar atas limpahan rezeki dari Tuhan, disertai kecenderungan untuk memperlihatkan kemapanan yang dimilikinya."
+      },
+      "umbul_umbul": {
+        "nama": "Umbul-umbul Terbalik",
+        "makna": "Menjadi pengingat akan tantangan dalam meraih kehormatan atau pengakuan publik, sehingga perlu menjaga nama baik secara konsisten."
+      },
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Terkena Air",
+      "makna": "Rentan menerima beban masalah atau tuntutan untuk menyelesaikan suatu perkara, padahal ia tidak mengetahui maupun ikut menikmati awal mula persoalannya."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 19,
+    "nama": "Tambir",
+    "gambar": "/images/19-tambir.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Siwa / Siwah",
+        "makna": "Menggambarkan ketidakselarasan antara perbuatan lahiriah dan niat batiniah. Tindakannya tampak baik di permukaan, tetapi di dalam hati kerap terselip pamrih atau keinginan tertentu, serta cenderung agak memaksa demi mencapai tujuannya."
+      },
+      "pohon": {
+        "nama": "Pohon Upas",
+        "makna": "Pohon bergetah dan beracun yang tidak layak dijadikan tempat berteduh. Simbol ini menjadi pengingat agar berhati-hati dalam bertutur kata, karena ucapannya mudah memicu emosi maupun menyesatkan orang lain."
+      },
+      "burung": {
+        "nama": "Burung Prenjak",
+        "makna": "Bertubuh kecil namun bersuara lantang, peka terhadap tanda-tanda alam, dan memiliki ketajaman batin. Meski demikian, ia juga mudah tersinggung, cepat panas hati, sedikit usil, cenderung sombong, serta gemar melebih-lebihkan cerita saat menyampaikan berita."
+      },
+      "bangunan": {
+        "nama": "Rumah di Atas",
+        "makna": "Melambangkan kecenderungan bersikap jumawa atau merasa lebih tinggi dari orang lain, sementara untuk meraih rezeki diperlukan usaha dan perjuangan yang lebih besar."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Kerakusan",
+      "makna": "Rentan menemui kemalangan yang bersumber dari dorongan nafsu atau keinginan yang terlalu besar terhadap suatu hal."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 20,
+    "nama": "Mendhangkungan",
+    "gambar": "/images/20-mendhangkungan.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Sakri",
+        "makna": "Leluhur para ksatria ini melambangkan watak satria pinandita, yakni perpaduan antara keberanian ksatria dan kesalehan seorang pertapa. Ia tekun melatih diri, rendah hati, saleh, serta dikaruniai aliran rezeki yang melimpah."
+      },
+      "pohon": {
+        "nama": "Kayu Plasa",
+        "makna": "Melambangkan jiwa spiritual yang kuat dan penuh berkah. Apabila ia mengabdikan diri pada suatu lembaga atau pemimpin, perjalanan kariernya cenderung cemerlang. Dalam rujukan primbon lain, kayu ini digambarkan sangat indah dan bermakna di lingkungan alam atau pedesaan, namun kurang terasa kegunaannya di tengah kota."
+      },
+      "burung": {
+        "nama": "Burung Wulung (Elang)",
+        "makna": "Elang yang gemar berburu mangsa di perairan ini mencerminkan sifat tergesa-gesa dalam mengambil langkah. Ia kerap bertindak lebih dulu sebelum menimbang dampaknya secara matang."
+      },
+      "bangunan": {
+        "nama": "Bangunan Menumpang di Atas",
+        "makna": "Menggambarkan kecenderungan memperlihatkan rezeki yang diperoleh, padahal untuk meraih kemapanan tersebut diperlukan kerja keras dan perjuangan ekstra."
+      },
+      "umbul_umbul": null,
+      "jembangan": {
+        "nama": "Membelakangi Air",
+        "makna": "Menandakan bahwa apabila ia mampu bersikap bersahaja, rendah hati, dan tenang dalam memimpin atau memberi arahan, cita-cita serta keberuntungannya akan tercapai di kemudian hari."
+      },
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Tertusuk Keris",
+      "makna": "Rentan mengalami kemalangan akibat serangan jarak dekat dari pihak lain ketika terlibat dalam konflik atau pertikaian."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 21,
+    "nama": "Maktal",
+    "gambar": "/images/21-maktal.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Sakutrem",
+        "makna": "Leluhur para ksatria yang melambangkan pengorbanan, pengabdian, dan keikhlasan. Berwatak satria pinandita, ia memiliki ketangguhan untuk menaklukkan lawan yang kuat sekaligus membawa isyarat bahwa keturunannya kelak akan menjadi orang-orang mulia. Di balik ketangguhannya, ia tetap menyimpan rasa sungkan dan sopan santun."
+      },
+      "pohon": {
+        "nama": "Pohon Nagasari",
+        "makna": "Pohon indah, wangi, bernilai tinggi, dan biasa ditanam di istana maupun tempat suci. Simbol ini menandakan pribadi berkualitas unggul dengan kemampuan berbicara di depan umum yang memikat, mudah disukai atasan, serta dikasihi Tuhan."
+      },
+      "burung": {
+        "nama": "Ayam Hutan",
+        "makna": "Berbulu cantik dengan kokok indah sebagai penanda pagi, lazim dipelihara oleh kalangan terpandang dalam sangkar bagus di depan rumah. Simbol ini mencerminkan pesona dan kebanggaan yang menarik perhatian kalangan berpengaruh."
+      },
+      "bangunan": {
+        "nama": "Bangunan Tiga Susun",
+        "makna": "Melambangkan potensi kemakmuran materi yang sangat besar dan kehidupan yang berkecukupan."
+      },
+      "umbul_umbul": {
+        "nama": "Umbul-umbul di Atas Rumah",
+        "makna": "Menandakan keselarasan antara kekayaan materi dan kehormatan derajat, sehingga kemakmurannya berjalan beriringan dengan kemuliaan nama baik."
+      },
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Keributan / Pertengkaran",
+      "makna": "Rentan menemui kemalangan akibat perselisihan atau perebutan kepentingan dengan orang lain."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 22,
+    "nama": "Wuye",
+    "gambar": "/images/22-wuye.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Kuwera",
+        "makna": "Dewa Kekayaan dan pembawa kebahagiaan ini menggambarkan pribadi berwatak prajurit yang tegas, tutur katanya memikat perhatian, tidak gemar mencampuri urusan orang ramai, serta selalu berhati-hati demi menjaga keselamatan diri. Suasana hatinya cenderung mudah berubah dan cepat merajuk, namun amarahnya tidak bertahan lama."
+      },
+      "pohon": {
+        "nama": "Pohon Tal",
+        "makna": "Pohon yang tumbuh besar, tinggi, kokoh, dan berumur panjang. Simbol ini melambangkan ketahanan hidup yang kuat serta pendirian yang mantap."
+      },
+      "burung": {
+        "nama": "Burung Podang Kuning",
+        "makna": "Menggambarkan pribadi yang cenderung tertutup dalam pergaulan luas, namun aktif dan riuh saat berada di ruang yang nyaman, serta memiliki semangat bersaing tinggi dan tidak ingin disaingi."
+      },
+      "bangunan": {
+        "nama": "Bangunan Terguling ke Depan",
+        "makna": "Melambangkan hati yang tulus namun mudah patah hati, dengan sikap yang terkadang terasa menjengkelkan bagi sekitar. Jalan menuju kesuksesan juga memerlukan perjuangan yang cukup berat."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": {
+        "nama": "Mengacungkan Senjata Keris ke Depan",
+        "makna": "Menandakan kewaspadaan tinggi serta ketajaman batin dan naluri dalam membaca situasi."
+      }
+    },
+    "sengkala": {
+      "utama": "Gangguan Setan",
+      "makna": "Rentan mengalami kemalangan akibat gangguan bersifat gaib atau melemahnya benteng spiritual dalam diri."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 23,
+    "nama": "Menahil",
+    "gambar": "/images/23-menahil.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Citragutra",
+        "makna": "Dewa seniman kahyangan ini mencerminkan pribadi yang mudah bergaul, penuh rasa sungkan, dan siap menanggung konsekuensi dari pilihannya. Meski ramah dan perasa hingga terkadang mudah tersentuh atau menangis, ia perlu melatih kedisiplinan agar tidak terkesan kurang bertanggung jawab."
+      },
+      "pohon": {
+        "nama": "Pohon Tenggarong",
+        "makna": "Pohon yang meramaikan suasana hutan; manfaat langsungnya mungkin tidak terlalu besar, tetapi daya tahan hidupnya sangat tangguh di berbagai kondisi."
+      },
+      "burung": {
+        "nama": "Burung Sepahan",
+        "makna": "Berkicau nyaring dan bersahaja dalam kebutuhan makan. Simbol ini menggambarkan pribadi yang teguh prinsipnya namun tetap berhati-hati, luwes, lembut pembawaannya, serta tidak mudah terpancing amarah."
+      },
+      "bangunan": null,
+      "umbul_umbul": null,
+      "jembangan": {
+        "nama": "Membelakangi Air",
+        "makna": "Menandakan bahwa sikap bersahaja dan rendah hati dalam menyampaikan arahan akan membawa tercapainya tujuan serta keberuntungan di kemudian hari."
+      },
+      "khusus": {
+        "nama": "Tombak Tanpa Sarung Dipangku",
+        "makna": "Melambangkan batin yang sangat tajam dan peka serta sikap rendah hati, namun cenderung enggan bergantung atau digandeng orang lain sehingga rentan memikul tekanan batin sendiri."
+      }
+    },
+    "sengkala": {
+      "utama": "Terkena Tombak",
+      "makna": "Rentan menemui kemalangan akibat serangan jarak jauh dari pihak lain ketika berada dalam situasi konflik atau pertikaian."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 24,
+    "nama": "Prangbakat",
+    "gambar": "/images/24-prangbakat.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Bima Sekti",
+        "makna": "Mencerminkan sosok Bima setelah memperoleh Tirta Pawita Sari, yakni pribadi yang tegas, konsekuen, dan adil—kebaikan dibalas kebaikan, demikian pula sebaliknya. Ia memiliki kemauan kuat, tekun, penuh semangat dalam bekerja, dan tidak diliputi rasa sungkan berlebihan. Walau hatinya cenderung kaku, di balik ketegasannya tersimpan sisi yang sedikit pemalu."
+      },
+      "pohon": {
+        "nama": "Pohon Kelapa / Kayu Glugu",
+        "makna": "Tumbuh tegap, gagah, dan perkasa. Simbol ini melambangkan pribadi bertekad kokoh meski terkadang keras kepala, serta banyak disukai oleh orang-orang yang pernah menerima bantuannya."
+      },
+      "burung": {
+        "nama": "Burung Raja Udang",
+        "makna": "Menggambarkan pribadi yang terampil dalam bekerja, namun pemalu, senang menyendiri, berhati sensitif, dan mudah merasa sakit hati."
+      },
+      "bangunan": null,
+      "umbul_umbul": null,
+      "jembangan": {
+        "nama": "Air Merendam Kaki Bagian Depan",
+        "makna": "Melambangkan gaya berkomunikasi atau memberi perintah yang terasa santai dan dingin di awal, namun sesungguhnya tegas dan keras di belakang."
+      },
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Jatuh saat Memanjat",
+      "makna": "Rentan menemui kemalangan justru ketika sedang berupaya naik menuju kedudukan atau pencapaian yang lebih tinggi."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 25,
+    "nama": "Bala",
+    "gambar": "/images/25-bala.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batari Durga",
+        "makna": "Penguasa dunia kegelapan yang dahulu merupakan bidadari Batari Uma ini melambangkan energi yang berani dan tidak gentar menghadapi lawan. Sisi gelapnya mencerminkan sifat usil, gemar membuat kegaduhan, pembawaan yang mengintimidasi, serta dorongan melakukan tindakan kurang terpuji secara diam-diam. Pengaruh watak raksasa perempuan ini juga kerap melahirkan pembawaan yang tegas atau tomboi, sehingga perlu penyelarasan batin (ruwatan atau pengendalian diri) agar kembali ke sisi terangnya."
+      },
+      "pohon": {
+        "nama": "Pohon Cemara",
+        "makna": "Kayunya lembut dan mudah diolah, tetapi menjadi keras dan awet setelah dibentuk. Simbol ini menggambarkan pribadi yang dihormati, gemar berbicara dengan tutur kata manis dan enak didengar, namun keras kepala jika sudah menginginkan sesuatu."
+      },
+      "burung": {
+        "nama": "Ayam Hutan",
+        "makna": "Memiliki bulu menawan dan kokok merdu sebagai penanda pagi, serta lazim dipelihara oleh kalangan terpandang di depan rumah. Simbol ini menggambarkan daya tarik yang dihargai oleh orang-orang berpengaruh."
+      },
+      "bangunan": {
+        "nama": "Rumah di Depan",
+        "makna": "Menggambarkan etos kerja keras, rezeki yang melimpah, keberuntungan yang baik, pengelolaan keuangan yang rapi, serta gemar berbagi. Sikap rendah hati tetap perlu dijaga agar terhindar dari sifat takabur dan serakah."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Racun",
+      "makna": "Rentan menemui kemalangan akibat zat berbahaya yang masuk ke dalam tubuh, baik berasal dari hewan, perbuatan orang lain, maupun ketidaksengajaan diri sendiri."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 26,
+    "nama": "Wugu",
+    "gambar": "/images/26-wugu.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Nglanglang Sujalma",
+        "makna": "Melambangkan pribadi yang berwawasan luas, banyak akal, dan berkecukupan secara materi. Meski hatinya terkadang mudah terusik rasa iri, ia tetap mampu bersikap lapang dada. Hal yang perlu diwaspadai adalah kebiasaan menjaga citra semata—tampak bersungguh-sungguh di hadapan orang lain padahal sebenarnya kurang giat berusaha."
+      },
+      "pohon": {
+        "nama": "Pohon Wuni",
+        "makna": "Buahnya tampak menarik dan menggugah selera, namun rasanya kerap terasa sepat atau kurang sesuai harapan saat dicicipi. Simbol ini menggambarkan pribadi yang sulit menahan keinginan dan memiliki ekspektasi tinggi sehingga mudah merasa kecewa, meski ia setia dan tidak mudah bosan pada barang yang sudah dimilikinya."
+      },
+      "burung": {
+        "nama": "Burung Podang Kuning",
+        "makna": "Menggambarkan pribadi yang cenderung tertutup dalam pergaulan luas, namun aktif berbicara di lingkaran dekatnya, serta kompetitif dan enggan disaingi."
+      },
+      "bangunan": {
+        "nama": "Rumah yang Pintunya Tertutup di Depan",
+        "makna": "Menandakan sikap yang sangat berhitung dalam urusan materi, kurang gemar bersedekah, dan terkesan hemat berlebihan, walau pertimbangannya bersifat rasional."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Digigit Ular",
+      "makna": "Rentan mengalami kemalangan akibat ancaman dari hewan berbisa maupun pihak berniat buruk yang selalu siaga menyerang sewaktu-waktu."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 27,
+    "nama": "Wayang",
+    "gambar": "/images/27-wayang.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batari Sri",
+        "makna": "Dewi Pertanian dan Pangan ini melambangkan pribadi yang berparas menarik, dermawan, penuh belas kasih, serta dihormati dan dicari oleh banyak orang. Tutur katanya sejuk, manis, dan menenangkan, disertai gerak-gerik yang luwes."
+      },
+      "pohon": {
+        "nama": "Pohon Cempaka",
+        "makna": "Pohon berbunga lebat yang indah dan harum. Simbol ini mencerminkan pribadi yang berempati tinggi, penuh kasih sayang, disenangi banyak kalangan, serta menjadi teladan bagi sekitarnya."
+      },
+      "burung": {
+        "nama": "Ayam Hutan",
+        "makna": "Berbulu cantik dengan kokok indah sebagai penanda pagi, lazim dipelihara oleh orang-orang terpandang dalam sangkar bagus di depan rumah. Simbol ini menandakan daya tarik yang kuat disertai aliran rezeki yang melimpah."
+      },
+      "bangunan": {
+        "nama": "Menduduki Panggung di Tengah Rumah",
+        "makna": "Menggambarkan kemudahan dalam memperoleh rezeki serta sikap yang sangat dermawan, tulus, dan terbuka kepada sesama."
+      },
+      "umbul_umbul": null,
+      "jembangan": {
+        "nama": "Air di Depan",
+        "makna": "Melambangkan hati yang dermawan, ikhlas dalam memberi, serta memiliki kesabaran yang luas."
+      },
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Tertusuk Keris",
+      "makna": "Rentan menemui kemalangan akibat serangan jarak dekat dari pihak lain saat terlibat dalam konflik atau pertikaian."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 28,
+    "nama": "Kulawu",
+    "gambar": "/images/28-kulawu.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Sadana",
+        "makna": "Dewa Sandang dan Rezeki ini melambangkan kehidupan yang berkecukupan, terhindar dari kesengsaraan berkepanjangan, serta aliran rezeki yang lancar. Pribadinya dermawan, mudah tersentuh hatinya, teguh pendirian, bermental kuat, dan memiliki pengaruh besar di lingkungannya."
+      },
+      "pohon": {
+        "nama": "Pohon Tal",
+        "makna": "Pohon yang tumbuh besar, tinggi, kokoh, dan berumur panjang. Simbol ini mencerminkan ketangguhan diri serta daya tahan hidup yang baik."
+      },
+      "burung": {
+        "nama": "Burung Kenari",
+        "makna": "Menggambarkan pribadi yang disukai oleh kalangan terpandang, bersikap tenang atau cenderung dingin, namun cukup boros dalam pengeluaran."
+      },
+      "bangunan": {
+        "nama": "Rumah di Depan",
+        "makna": "Melambangkan pribadi pekerja keras dengan rezeki berlimpah, keberuntungan baik, pengelolaan keuangan yang tertata, serta gemar berbagi. Tetap perlu menjaga kerendahan hati agar tidak jatuh pada sifat takabur dan serakah."
+      },
+      "umbul_umbul": {
+        "nama": "Membawa Umbul-umbul",
+        "makna": "Menandakan kedudukan yang dihormati dan dimuliakan, disertai rasa percaya diri yang baik. Ia cenderung gemar memperlihatkan hasil kerjanya, sehingga tetap perlu berhati-hati dalam bersikap."
+      },
+      "jembangan": null,
+      "khusus": {
+        "nama": "Keris Telanjang di Sebelahnya",
+        "makna": "Melambangkan keyakinan dan ketajaman tekad bahwa segala cita-cita yang diperjuangkannya akan terwujud di kemudian hari."
+      }
+    },
+    "sengkala": {
+      "utama": "Bisa Beracun",
+      "makna": "Rentan mengalami kemalangan akibat zat berbahaya atau serangan balasan dari hewan berbisa maupun pihak berniat buruk yang merasa terancam oleh keberadaannya."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 29,
+    "nama": "Dhukut",
+    "gambar": "/images/29-dhukut.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batara Basuki",
+        "makna": "Dewa Keselamatan dan Harapan yang berwujud ular putih ini melambangkan perlindungan sekaligus kewaspadaan. Meski membawa harapan keselamatan, sisi wataknya menyimpan kecenderungan untuk bertindak di luar aturan atau menyimpang jika tidak dikendalikan dengan baik."
+      },
+      "pohon": {
+        "nama": "Pohon Pandan",
+        "makna": "Memiliki tampilan bagus dan harum, namun sering terabaikan. Simbol ini menggambarkan pribadi perfeksionis yang menuntut kesempurnaan dalam setiap pekerjaannya, tetapi rentan diliputi rasa iri hati dan dorongan berbuat kurang baik."
+      },
+      "burung": {
+        "nama": "Burung Merak",
+        "makna": "Berbulu sangat indah meski tidak mampu terbang tinggi, lazim dipelihara oleh kalangan terpandang di depan rumah sebagai kebanggaan. Simbol ini menandakan pesona yang memikat disertai aliran rezeki yang melimpah."
+      },
+      "bangunan": {
+        "nama": "Rumah di Atas dan di Belakang",
+        "makna": "Menandakan aliran rezeki yang baik disertai sikap sangat protektif dalam menjaga aset maupun kepemilikannya."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": {
+        "nama": "Memegang Senjata Terhunus ke Depan",
+        "makna": "Melambangkan pribadi yang cerdas, berhati tajam, dan selalu berbicara secara terus terang tanpa basa-basi."
+      }
+    },
+    "sengkala": {
+      "utama": "Muntah Darah",
+      "makna": "Rentan mengalami kemalangan berupa gangguan kesehatan pada organ dalam, baik yang dipicu oleh faktor medis maupun pengaruh batin dan supranatural."
+    },
+    "catatan_praktis": null
+  },
+  {
+    "id": 30,
+    "nama": "Watugunung",
+    "gambar": "/images/30-watugunung.webp",
+    "simbol": {
+      "dewa": {
+        "nama": "Batari Nagagini dan Batara Antaboga",
+        "makna": "Wuku terakhir ini dinaungi oleh dua sosok dewa. Batari Nagagini, putri Antaboga, melambangkan pribadi yang penurut dan mudah memercayai perkataan orang lain, namun terkadang mudah membagi perhatian cinta serta gemar mencari-cari kesalahan orang lain. Sementara itu, Batara Antaboga sang penguasa bumi lapis ketujuh mewariskan sifat bumi yang kuat menjalani laku prihatin dan gemar merantau atau tinggal jauh dari daerah asal, disertai sisi tinggi hati, gemar berdebat, dan enggan disaingi."
+      },
+      "pohon": {
+        "nama": "Pohon Wijayakusuma",
+        "makna": "Bunga indah dan harum yang mekar di malam hari, bersifat misterius, dan kerap menjadi pertanda penting. Simbol ini menggambarkan pribadi yang gemar menyepi serta memiliki tutur kata penuh wibawa dan terasa bertuah (wingit)."
+      },
+      "burung": {
+        "nama": "Burung Brenggi / Pergam Hijau",
+        "makna": "Melambangkan pribadi yang berpenampilan menarik, namun cenderung mengutamakan kepentingan diri sendiri atau egois."
+      },
+      "bangunan": {
+        "nama": "Menghadap Candi",
+        "makna": "Menggambarkan pribadi yang tekun beribadah, sanggup menjalani laku prihatin, dan memiliki kedekatan kuat dengan dunia spiritual."
+      },
+      "umbul_umbul": null,
+      "jembangan": null,
+      "khusus": null
+    },
+    "sengkala": {
+      "utama": "Dianiaya",
+      "makna": "Rentan mengalami kemalangan akibat tindakan jahat yang dilakukan secara terang-terangan di depan mata dan disadari, namun sulit dilawan karena sudah kalah daya."
+    },
+    "catatan_praktis": null
+  }
+]
